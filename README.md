@@ -1,2 +1,2 @@
 # AI-Fun-2027
-Artificial intelligence Fundamental - Hand-on AI and ML with KNIME and Python
+Artificial Intelligence Fundamentals - Hands-on AI and ML with KNIME and Python
